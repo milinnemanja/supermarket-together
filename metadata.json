@@ -1,0 +1,5 @@
+{
+  "name": "Supermarket Together - Best Price Calculator",
+  "description": "Calculate the optimal selling price for items in Supermarket Together based on developer recommendations (2x Market Price - $0.01).",
+  "requestFramePermissions": []
+}
